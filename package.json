@@ -6,6 +6,6 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "hardhat": "^2.19.0"
+    "hardhat": "^2.28.6"
   }
 }
